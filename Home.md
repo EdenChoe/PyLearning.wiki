@@ -1,4 +1,3 @@
-> 
 def createCounter():
     l = [0]
     def count():
